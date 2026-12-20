@@ -47,6 +47,8 @@ $rootFiles = @(
     "project-catalog.js",
     "project-management.js",
     "projects-firebase.js",
+    "projects-showcase.css",
+    "projects-showcase.js",
     "blog-firebase.js",
     "blog-page.js",
     "blog-page.css",

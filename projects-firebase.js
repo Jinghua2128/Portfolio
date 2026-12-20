@@ -289,6 +289,7 @@ function renderProjects(projects) {
     renderProjectGrid(projects, featured);
     if (gridRects) playGridReflow(gridRects);
     alignInitialCaseStudy();
+    document.dispatchEvent(new CustomEvent("portfolio:projects-rendered", { detail: { projects } }));
 }
 
 function chooseFeaturedProjects(projects) {

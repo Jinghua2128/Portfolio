@@ -1025,3 +1025,15 @@ D:\Portfolio\HANDOFF.md
 - Catalog + runtime profile now describe the hub (class scheduling + browser Python workspace), link to the schedule URL, and rank `empire-ai-teacher-hub` at `-1` so it sorts first. CourseCarry remains 02.
 - Review showcase draft uses the same image/link and opens on Teacher Hub (01 / 08).
 - Deployed commit `6f22c4f`; workflow run `46121196513` succeeded. Live check on `/projects`: Teacher Hub first, image loaded, eight cards, no PoliteLoad, no teammate names; no page errors.
+
+## Projects page — live interactive showcase — 2026-12-20 16:45 SGT
+
+- Owner: focus on UI design and interaction, not text.
+- Ported the interactive showcase into the real `projects.html` (not only review):
+  - New `.ps-showcase` stage + draggable project reel sits above the legacy sections. Legacy featured/library/case-study/CTA sections are hidden (`hidden`) so `projects-firebase.js` still updates hidden DOM targets without errors.
+  - New `projects-showcase.js` renders from the same catalog/Firebase data (`document` event `portfolio:projects-rendered` dispatched by `renderProjects`), supports hover-preview, click select, arrow-key rail navigation, drag/inertia/snapping, prev/next, stage swipe, image parallax, clip-wipe transitions, progress bar, Details drawer, and `#project-<key>` / legacy `#case-study-<name>` deep links.
+  - New `projects-showcase.css`; body gets `projects-page`; new files added to deploy allowlist; build now **53 files / 234 references / 4 anchors**.
+  - Teacher Hub stays first (`projectDisplayRank -1`), starts the stage with its image and schedule link; `Details` opens the existing project drawer for each project.
+  - No new copy walls: heading/count/stage/concept reel only; legacy text-heavy sections remain hidden for JS compatibility.
+- Local verification: 1440 + 390, stage/reel render, img loaded, no overflow, no console errors in latest run; hover preview selects EchoWorks; prev/next, drag, hash selection, Details drawer work. A transient local `content-order.js` connection reset was unrelated to the showcase code.
+- Next: deploy this showcase (build passes), verify `/projects` live, then apply the same UI-first language to Blog if requested.

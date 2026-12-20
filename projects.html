@@ -14,8 +14,9 @@
     <title>Projects | Liu GuangXuan</title>
     <link rel="icon" href="imgs/Logo/icon.ico" />
     <link rel="stylesheet" href="styles.css?v=20261124-3" />
+    <link rel="stylesheet" href="projects-showcase.css?v=20261220-1" />
 </head>
-<body>
+<body class="projects-page">
     <canvas class="site-canvas" data-site-canvas aria-hidden="true"></canvas>
 
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -42,7 +43,59 @@
     </div>
 
     <main id="main-content">
-        <section class="section project-showcase-section">
+        <section class="ps-showcase" id="project-showcase" aria-labelledby="showcase-title">
+            <div class="section-inner">
+                <div class="project-head">
+                    <h1 class="page-title" id="showcase-title">Things I've built.</h1>
+                    <span class="project-count" id="ps-count">8 projects</span>
+                </div>
+
+                <div class="stage-shell" id="ps-stage-shell">
+                    <div class="stage-media" id="ps-stage-media">
+                        <img id="ps-stage-image" src="imgs/Projects/EmpireAI-TeacherHub/empire-ai-teacher-hub.jpg" alt="Empire AI Teacher Hub preview" />
+                        <span class="stage-monogram" id="ps-stage-monogram" hidden></span>
+                    </div>
+                    <div class="stage-scrim" aria-hidden="true"></div>
+
+                    <div class="stage-top">
+                        <span class="stage-index" id="ps-stage-index">01 / 08</span>
+                        <span class="stage-hint">Hover the reel · drag to browse</span>
+                    </div>
+
+                    <div class="stage-content" id="ps-stage-content" aria-live="polite">
+                        <p class="stage-category" id="ps-category">Web / Education</p>
+                        <h2 class="stage-title" id="ps-title">Empire AI Teacher Hub</h2>
+                        <p class="stage-desc" id="ps-desc">A teacher hub with class scheduling and a browser-based Python workspace.</p>
+                        <div class="stage-tools" id="ps-tools"></div>
+                    </div>
+
+                    <div class="stage-actions">
+                        <a class="btn btn-primary" id="ps-link" href="https://empire-ai-teacher-hub.vercel.app/schedule" target="_blank" rel="noopener noreferrer">Open project ↗</a>
+                        <button class="text-action stage-details" id="ps-details" type="button">Details</button>
+                    </div>
+
+                    <button class="stage-nav prev" id="ps-prev" type="button" aria-label="Previous project">←</button>
+                    <button class="stage-nav next" id="ps-next" type="button" aria-label="Next project">→</button>
+                </div>
+            </div>
+
+            <div class="project-rail-wrap">
+                <div class="section-inner">
+                    <div class="rail-label">
+                        <h2>All projects</h2>
+                        <span>Drag · scroll · arrow keys</span>
+                    </div>
+                    <div class="project-rail" id="ps-rail" role="tablist" aria-label="Choose a project"></div>
+                    <div class="rail-progress" aria-hidden="true"><span id="ps-progress"></span></div>
+                    <div class="rail-foot">
+                        <span id="ps-counter">01 / 08</span>
+                        <span>Selected work</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section project-showcase-section" hidden>
             <div class="section-inner project-showcase-shell">
                 <div class="project-showcase-top">
                     <div class="project-showcase-copy">
@@ -94,7 +147,7 @@
             </div>
         </section>
 
-        <section class="section case-studies-section" aria-labelledby="case-studies-title">
+        <section class="section case-studies-section" hidden aria-labelledby="case-studies-title">
             <div class="section-inner">
                 <span class="section-tag">// behind the work</span>
                 <h2 class="section-title" id="case-studies-title">Project Case Studies</h2>
@@ -172,6 +225,7 @@
     <script src="content-order.js"></script>
     <script src="project-highlights.js?v=20261007-1"></script>
     <script src="project-catalog.js?v=20261128-2"></script>
-    <script src="projects-firebase.js?v=20261128-2"></script>
+    <script src="projects-firebase.js?v=20261220-1"></script>
+    <script src="projects-showcase.js?v=20261220-1"></script>
 </body>
 </html>

@@ -1037,3 +1037,4 @@ D:\Portfolio\HANDOFF.md
   - No new copy walls: heading/count/stage/concept reel only; legacy text-heavy sections remain hidden for JS compatibility.
 - Local verification: 1440 + 390, stage/reel render, img loaded, no overflow, no console errors in latest run; hover preview selects EchoWorks; prev/next, drag, hash selection, Details drawer work. A transient local `content-order.js` connection reset was unrelated to the showcase code.
 - Next: deploy this showcase (build passes), verify `/projects` live, then apply the same UI-first language to Blog if requested.
+- Polished the showcase after first live check: categories now prefer the approved catalog category (Firebase EchoWorks "WEBSITE_AR" becomes "Web / Interactive Training"); hover-rail preview, stage transitions and swipe are unchanged. Rebuilt and redeployed.

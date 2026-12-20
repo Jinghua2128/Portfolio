@@ -43,6 +43,8 @@
     const dedupeKey = (project) => window.getProjectDedupeKey ? window.getProjectDedupeKey(project) : slug(titleOf(project));
 
     const normalize = (project) => {
+        const key = dedupeKey(project);
+        const approved = (window.PortfolioProjectCatalog || []).find((item) => dedupeKey(item) === key);
         const candidateImage = project.imageUrl || project.coverImage || "";
         const imageUrl = window.PortfolioProjectPolicy?.imageURL ? window.PortfolioProjectPolicy.imageURL(candidateImage) : candidateImage;
         const toolList = window.PortfolioEditor?.list ? window.PortfolioEditor.list(project.tools) : (Array.isArray(project.tools) ? project.tools : []);
@@ -60,14 +62,14 @@
             raw: project,
             details: { ...project, caseStudyUrl: "" },
             title: titleOf(project),
-            category: project.category || "Project",
+            category: approved?.category || project.category || "Project",
             description: descriptionOf(project),
             tools: toolList.length ? toolList.slice(0, 4) : tags.slice(0, 3),
             image: imageUrl,
             monogram: initialsOf(project),
             link: href,
             linkLabel: label,
-            key: dedupeKey(project),
+            key,
         };
     };
 
